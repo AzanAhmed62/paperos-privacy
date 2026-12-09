@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for Universal Media Hub, an Android media player and downloader.">
+  <title>Universal Media Hub — Privacy Policy</title>
+  <style>
+    :root{color-scheme:light dark;--bg:#f4f5f7;--panel:#fff;--ink:#17191d;--muted:#59616d;--line:#dce1e7;--accent:#2459a6;--note:#edf3fc}
+    @media(prefers-color-scheme:dark){:root{--bg:#11151b;--panel:#1a2029;--ink:#edf1f6;--muted:#b3bdca;--line:#303a48;--accent:#9fc2ff;--note:#202c3e}}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:820px;margin:0 auto;padding:42px 22px 64px}header{padding-bottom:22px;border-bottom:1px solid var(--line)}
+    h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}
+    h2{font-size:1.25rem;line-height:1.3;margin:34px 0 10px}p{margin:0 0 14px}ul{padding-left:24px;margin:8px 0 18px}li{margin:6px 0}
+    .meta,.muted{color:var(--muted)}.meta{font-size:.94rem}.summary{margin:24px 0;padding:18px 20px;background:var(--note);border:1px solid var(--line);border-radius:14px}
+    a{color:var(--accent);overflow-wrap:anywhere}.contact{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+    footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+    code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Universal Media Hub Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> Universal Media Hub for Android<br>
+    <strong>Package:</strong> <code>com.azanahmed.universalmediahub</code><br>
+    <strong>Developer:</strong> Azan Ahmed<br>
+    <strong>Effective date:</strong> December 10, 2026</p>
+  </header>
+
+  <p>This Privacy Policy explains how Universal Media Hub ("the app") handles information when you use its media playback, local library, playlist, bookmark, diagnostics, and download features.</p>
+
+  <div class="summary">
+    <strong>In brief</strong>
+    <ul>
+      <li>The app does not require an account and does not operate a developer-run account or media-upload server.</li>
+      <li>Your library information, playback progress, playlists, bookmarks, preferences, diagnostics, and download history are stored on your device.</li>
+      <li>When you play or download media from a remote URL, your device connects directly to the server hosting that media. That server can receive ordinary connection information such as your IP address and the requested URL.</li>
+      <li>One-time Pro purchases are handled through Google Play Billing.</li>
+      <li>The app does not include advertising, analytics, or crash-reporting SDKs in the reviewed release dependencies.</li>
+    </ul>
+  </div>
+
+  <h2>1. Information stored on your device</h2>
+  <p>To provide its features, the app stores information locally in its app-specific storage. Depending on the features you use, this can include:</p>
+  <ul>
+    <li><strong>Media-library details:</strong> content URIs or file references, display names, media type, folder information, MIME/container type, file size, duration, dimensions, codecs, date added, playback position, favourite status, and selected audio or subtitle tracks.</li>
+    <li><strong>Playback and library organisation:</strong> playlists and their names, playlist membership, bookmarks, bookmark labels and positions, and playback preferences.</li>
+    <li><strong>Diagnostics:</strong> the media reference and display name associated with a diagnostic report, media/container and codec information, decoder availability, playback error details, and the report time. Diagnostic reports remain on your device unless you independently share information outside the app.</li>
+    <li><strong>Download information:</strong> the URL you submit, file name, selected destination, download progress and status, file size, checksum, and any local error message.</li>
+    <li><strong>App preferences:</strong> playback speed, subtitle appearance and timing, audio settings, decoder choice, theme, gesture settings, and your selected download-folder reference.</li>
+  </ul>
+  <p>This information is used to operate the app's features. The app does not send this local library, playlist, bookmark, playback-history, or diagnostic database to the developer.</p>
+
+  <h2>2. Media access and permissions</h2>
+  <p>The app lets you open media using Android's file and content-selection mechanisms and access folders you explicitly choose. Android grants the app access to the selected items or folders. The app reads media and related metadata to display your library and play or diagnose selected files.</p>
+  <p>The app uses internet access for remote media playback, user-requested downloads, and Google Play Billing. It uses foreground-service and notification capabilities for playback and download status where supported. It does not request contacts, precise location, camera, or microphone permissions in the reviewed Android manifest.</p>
+
+  <h2>3. Remote media playback and downloads</h2>
+  <p>If you enter, open, or otherwise select a remote media URL, your device makes network requests directly to the server or content provider hosting that media. If you use the download feature, the app sends a request to the URL you supplied to retrieve the file. Download requests identify the app through a Universal Media Hub user-agent string and may include a byte-range header when resuming a download.</p>
+  <p>The remote server and its hosting, CDN, or network providers may receive your device's IP address, the requested URL and path, request headers, connection details, and information normally generated by HTTP requests. The remote provider may log or otherwise process this information under its own privacy policy. The developer does not control those providers and does not receive these requests through an app-operated proxy.</p>
+  <p>Remote media providers may also receive requests for media segments, playlists, manifests, subtitles, or other resources needed for playback. Avoid opening URLs containing private credentials or access tokens unless you trust the destination. The app may store a download URL locally in your download history.</p>
+
+  <h2>4. Google Play Billing and Pro purchases</h2>
+  <p>The app uses Google Play Billing to display the available one-time Pro product, start checkout, and check or restore an existing purchase. Google Play handles checkout and payment processing. Google may process information associated with your Google Play account, purchase, payment method, device, and transaction in accordance with Google's terms and privacy disclosures.</p>
+  <p>The app does not collect or store your payment-card details or Google account password. The app does not send purchase tokens to a developer-operated server. It stores a local entitlement status so Pro access can be reflected in the app. For information about Google's processing, review <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://support.google.com/googleplay/answer/2850369">Google Play's payment information</a>.</p>
+
+  <h2>5. Sharing and sale of information</h2>
+  <p>The developer does not sell your personal information. The app does not provide your locally stored library, playlists, bookmarks, playback history, or diagnostic database to the developer or to advertising or analytics companies.</p>
+  <p>Information is disclosed to third parties only as part of the feature you choose or the platform services needed to operate the app:</p>
+  <ul>
+    <li><strong>Remote media hosts and their infrastructure providers:</strong> receive network requests when you play or download media from their URLs, as described above.</li>
+    <li><strong>Google Play:</strong> processes billing and purchase-related information when you use the Pro purchase or restore feature.</li>
+    <li><strong>Android and device services:</strong> provide file selection, storage access, notifications, media playback, and operating-system functions.</li>
+  </ul>
+  <p>The app does not include advertising or analytics SDKs in the reviewed release dependency configuration. This statement describes the app's reviewed implementation and may change if a future version adds services or SDKs.</p>
+
+  <h2>6. Data retention and deletion</h2>
+  <p>Locally stored app data remains on your device until you delete it or remove the app. You can remove individual download records and downloaded files through the app where that option is provided, clear diagnostic reports through the diagnostics feature, and remove media or folders using the relevant library controls or Android file manager.</p>
+  <p>Uninstalling the app removes its app-private database, preferences, and app-private downloaded files. Files that you chose to save to a shared or user-selected device folder are outside the app's private storage and may remain after uninstall; delete those files separately using your device's file manager.</p>
+  <p>The app's Android backup rules exclude its Room database and app-private download/temporary-download directories from cloud backup and device transfer. Other eligible app settings may be handled by Android backup according to your device and account settings.</p>
+
+  <h2>7. Children's privacy</h2>
+  <p>Universal Media Hub is a general-purpose media utility and is not designed specifically for children. The app does not knowingly collect personal information from children through a developer-operated account or server. If you believe a child has provided personal information directly to the developer, contact us using the details below.</p>
+
+  <h2>8. Security</h2>
+  <p>App library and preference information is stored in the app's local Android storage. Access to app-private storage is governed by Android's application sandbox and your device's security settings. Network security for remote media requests also depends on the destination server; use HTTPS URLs when available. No method of storage or transmission can be guaranteed to be completely secure.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>This policy may be updated when the app's features, dependencies, or legal requirements change. The latest version will be published at this same URL. The effective date above indicates when this version took effect.</p>
+
+  <h2>10. Contact</h2>
+  <div class="contact">
+    <p>For privacy questions or requests about this policy, contact the developer:</p>
+    <p><strong>Azan Ahmed</strong><br><a href="mailto:aizenkhaan@gmail.com">aizenkhaan@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <p>Universal Media Hub · Privacy Policy · Effective December 10, 2026</p>
+  </footer>
+</main>
+</body>
+</html>
